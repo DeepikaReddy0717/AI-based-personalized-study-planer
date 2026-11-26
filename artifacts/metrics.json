@@ -1,0 +1,64 @@
+{
+  "records": 100000,
+  "students": 2000,
+  "subjects": [
+    "Data Structures",
+    "Java",
+    "Python",
+    "DBMS",
+    "Operating Systems",
+    "Computer Networks",
+    "Software Engineering",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Cloud Computing"
+  ],
+  "xgboost": {
+    "accuracy": 0.7998,
+    "f1": 0.7992099478756857,
+    "cv_accuracy": 0.6956,
+    "logreg_accuracy": 0.7817
+  },
+  "hdbscan": {
+    "clusters": 10,
+    "silhouette": 0.7935684922720027,
+    "noise_pct": 0.0
+  },
+  "lstm": {
+    "RMSE": 8.813000118135509,
+    "MAE": 6.5606587475368014,
+    "R2": 0.6667957149489443,
+    "Last_Value_RMSE": 12.333850777433623,
+    "Window_Avg_RMSE": 10.367353942919948
+  },
+  "rl": [
+    {
+      "Planner": "Random",
+      "Avg marks gain (pts)": 1.523,
+      "Weakest-3 gain (pts)": 1.81,
+      "Final fatigue": 0.51,
+      "Total reward": 0.296
+    },
+    {
+      "Planner": "Static equal-split",
+      "Avg marks gain (pts)": 1.54,
+      "Weakest-3 gain (pts)": 1.889,
+      "Final fatigue": 0.62,
+      "Total reward": -0.523
+    },
+    {
+      "Planner": "Rule: priority-first",
+      "Avg marks gain (pts)": 1.521,
+      "Weakest-3 gain (pts)": 3.622,
+      "Final fatigue": 0.62,
+      "Total reward": -0.196
+    },
+    {
+      "Planner": "RL (Q-learning)",
+      "Avg marks gain (pts)": 1.56,
+      "Weakest-3 gain (pts)": 2.471,
+      "Final fatigue": 0.214,
+      "Total reward": 2.617
+    }
+  ]
+}
