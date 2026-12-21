@@ -1,4 +1,4 @@
-HAPES-Q: AI-Based Personalized Study Planner
+HAPES-Q: Hybrid Adaptive Personalised Education Scheduling using Q-learning
 
 Setup (use Python 3.11)
   pip install -r requirements.txt
